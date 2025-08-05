@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="org.Abc.ExtentReportListners"/>
+        <listener class-name="org.Abc.RetryListners"/>
+    </listeners>
+    <test name="LoginTestcase">
+        <classes>
+            <class name="PageObjectModel.LoginTestcase">
+                <methods>
+                    <include name="logintest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
